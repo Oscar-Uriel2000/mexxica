@@ -32,7 +32,7 @@ export const Navbar = () => {
           href="#inicio"
           className="flex items-center gap-3 font-bold text-lg text-gold-gradient"
         >
-          Ingenierías Mexxica
+          Ingenierías Mexxicaa
         </a>
 
         <div className="hidden md:flex items-center gap-8">
