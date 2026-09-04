@@ -160,7 +160,7 @@ export const Contacto = () => {
   const inputError = "border-red-500/70 focus:border-red-500";
 
   const getInputClass = (field: keyof FormData) =>
-    `${inputBase} ${touched[field] && errors[field] ? inputError : inputValid}`;
+    ${inputBase} ${touched[field] && errors[field] ? inputError : inputValid};
 
   return (
     <>
@@ -246,7 +246,7 @@ export const Contacto = () => {
                 value={formData.projectType}
                 onChange={handleChange}
                 onBlur={handleBlur}
-                className={`${getInputClass("projectType")} appearance-none text-stone-600 [&:not([value=''])]:text-stone-200`}
+                className={${getInputClass("projectType")} appearance-none text-stone-600 [&:not([value=''])]:text-stone-200}
               >
                 <option value="">Tipo de proyecto</option>
                 <option>Arquitectura & Diseño</option>
@@ -272,7 +272,7 @@ export const Contacto = () => {
                 onBlur={handleBlur}
                 placeholder="Cuéntanos sobre tu proyecto..."
                 rows={4}
-                className={`${getInputClass("message")} resize-none`}
+                className={${getInputClass("message")} resize-none}
               />
               {touched.message && errors.message && (
                 <p className="text-xs text-red-400 font-body px-1">

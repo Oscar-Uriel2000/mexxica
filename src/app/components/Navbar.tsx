@@ -15,7 +15,6 @@ export const Navbar = () => {
     { label: "Inicio", href: "#inicio" },
     { label: "Quiénes Somos", href: "#quienes-somos" },
     { label: "Servicios", href: "#servicios" },
-    { label: "Proyectos", href: "#proyectos" },
     { label: "Contacto", href: "#contacto" },
   ];
 
@@ -32,7 +31,7 @@ export const Navbar = () => {
           href="#inicio"
           className="flex items-center gap-3 font-bold text-lg text-gold-gradient"
         >
-          Ingenierías Mexxicaa
+          Ingenierías Mexxica
         </a>
 
         <div className="hidden md:flex items-center gap-8">
